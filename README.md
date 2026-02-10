@@ -1,6 +1,8 @@
-# saas-communication-tool
-## Backend
+# SaaS Communication Tool
 
-- Node.js
-- Express
-- Deployed on Render
+Multi-tenant SaaS for customer and internal task management.
+
+## Repository Structure
+
+- backend/ : Node.js + Express API
+- frontend/ : React (Vite)
